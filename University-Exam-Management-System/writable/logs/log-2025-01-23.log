@@ -1,0 +1,76 @@
+CRITICAL - 2025-01-23 23:26:04 --> Error: Class "App\Controllers\AdminModel" not found
+[Method: POST, Route: SignIn_Process_admin]
+in APPPATH\Controllers\AdminLogin_Controller.php on line 17.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminLogin_Controller->SignIn_Process_admin()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminLogin_Controller))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-23 23:26:37 --> Error: Class "App\Models\AdminModel" not found
+[Method: POST, Route: SignIn_Process_admin]
+in APPPATH\Controllers\AdminLogin_Controller.php on line 17.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminLogin_Controller->SignIn_Process_admin()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminLogin_Controller))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-23 23:27:41 --> Error: Class "App\Models\AdminModel" not found
+[Method: POST, Route: SignIn_Process_admin]
+in APPPATH\Controllers\AdminLogin_Controller.php on line 17.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminLogin_Controller->SignIn_Process_admin()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminLogin_Controller))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-23 23:32:51 --> TypeError: mysqli_result::fetch_object(): Argument #1 ($class) must be a valid class name, App\Models\Admins given
+[Method: POST, Route: SignIn_Process_admin]
+in SYSTEMPATH\Database\MySQLi\Result.php on line 156.
+ 1 SYSTEMPATH\Database\MySQLi\Result.php(156): mysqli_result->fetch_object('App\\Models\\Admins')
+ 2 SYSTEMPATH\Database\BaseResult.php(161): CodeIgniter\Database\MySQLi\Result->fetchObject('App\\Models\\Admins')
+ 3 SYSTEMPATH\Database\BaseResult.php(116): CodeIgniter\Database\BaseResult->getCustomResultObject('App\\Models\\Admins')
+ 4 SYSTEMPATH\Database\BaseResult.php(403): CodeIgniter\Database\BaseResult->getResult('App\\Models\\Admins')
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseResult->getFirstRow('App\\Models\\Admins')
+ 6 SYSTEMPATH\BaseModel.php(714): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Models\AdminModel.php(25): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Controllers\AdminLogin_Controller.php(24): App\Models\AdminModel->login('admin', 'admin123')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminLogin_Controller->SignIn_Process_admin()
+10 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminLogin_Controller))
+11 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-23 23:36:56 --> Error: Call to undefined method App\Entities\Admins::verifyPassword()
+[Method: POST, Route: SignIn_Process_admin]
+in APPPATH\Models\AdminModel.php on line 27.
+ 1 APPPATH\Controllers\AdminLogin_Controller.php(24): App\Models\AdminModel->login('admin', 'admin123')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminLogin_Controller->SignIn_Process_admin()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminLogin_Controller))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-23 23:40:15 --> ArgumentCountError: password_verify() expects exactly 2 arguments, 1 given
+[Method: POST, Route: SignIn_Process_admin]
+in APPPATH\Models\AdminModel.php on line 27.
+ 1 APPPATH\Models\AdminModel.php(27): password_verify(Object(SensitiveParameterValue))
+ 2 APPPATH\Controllers\AdminLogin_Controller.php(24): App\Models\AdminModel->login('admin', 'admin123')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminLogin_Controller->SignIn_Process_admin()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminLogin_Controller))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-23 23:40:32 --> ArgumentCountError: password_verify() expects exactly 2 arguments, 1 given
+[Method: POST, Route: SignIn_Process_admin]
+in APPPATH\Models\AdminModel.php on line 27.
+ 1 APPPATH\Models\AdminModel.php(27): password_verify(Object(SensitiveParameterValue))
+ 2 APPPATH\Controllers\AdminLogin_Controller.php(24): App\Models\AdminModel->login('admin', 'admin123')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminLogin_Controller->SignIn_Process_admin()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminLogin_Controller))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

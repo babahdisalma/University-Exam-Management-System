@@ -1,0 +1,822 @@
+CRITICAL - 2025-01-24 00:16:52 --> Error: Class "App\Controllers\Admins" not found
+[Method: GET, Route: init-admin]
+in APPPATH\Controllers\AdminLogin_Controller.php on line 16.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AdminLogin_Controller->initAdmin()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminLogin_Controller))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 00:56:54 --> Error: Class "app\Models\AdminCRUDModel" not found
+[Method: GET, Route: Dashboard_admin]
+in APPPATH\Controllers\Admin_DashboardController.php on line 9.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_DashboardController->adminDashboard()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_DashboardController))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 01:00:39 --> Error: Class "App\Models\Model" not found
+[Method: GET, Route: Dashboard_admin]
+in APPPATH\Models\AdminCRUDModel.php on line 4.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\GestionDeExamens\\app\\Models\\AdminCRUDModel.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\AdminCRUDModel')
+ 4 APPPATH\Controllers\Admin_DashboardController.php(9): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\AdminCRUDModel')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_DashboardController->adminDashboard()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_DashboardController))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 01:03:16 --> ErrorException: Declaration of App\Models\AdminCRUDModel::update($UserID, $firstName, $lastName, $academicEmail, $roleId) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: Dashboard_admin]
+in APPPATH\Models\AdminCRUDModel.php on line 43.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-01-24 01:04:36 --> ErrorException: Declaration of App\Models\AdminCRUDModel::delete($UserID) must be compatible with CodeIgniter\BaseModel::delete($id = null, bool $purge = false)
+[Method: GET, Route: Dashboard_admin]
+in APPPATH\Models\AdminCRUDModel.php on line 53.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-01-24 01:04:48 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "dashbaordAdmin.php"
+[Method: GET, Route: Dashboard_admin]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('dashbaordAdmin.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('dashbaordAdmin', [], true)
+ 3 APPPATH\Controllers\Admin_DashboardController.php(15): view('dashbaordAdmin', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_DashboardController->adminDashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_DashboardController))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 01:06:47 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "dashbaordAdmin.php"
+[Method: GET, Route: Dashboard_admin]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('dashbaordAdmin.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('dashbaordAdmin', [], true)
+ 3 APPPATH\Controllers\Admin_DashboardController.php(15): view('dashbaordAdmin', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_DashboardController->adminDashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_DashboardController))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 01:07:08 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "dashbaordAdmin.php"
+[Method: GET, Route: Dashboard_admin]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('dashbaordAdmin.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('dashbaordAdmin', [], true)
+ 3 APPPATH\Controllers\Admin_DashboardController.php(15): view('dashbaordAdmin', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_DashboardController->adminDashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_DashboardController))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 01:10:08 --> ErrorException: Undefined variable $use
+[Method: GET, Route: Dashboard_admin]
+in APPPATH\Views\dashboardAdmin.php on line 179.
+ 1 APPPATH\Views\dashboardAdmin.php(179): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $use', 'C:\\xampp\\htdocs\\GestionDeExamens\\app\\Views\\dashboardAdmin.php', 179)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\GestionDeExamens\\app\\Views\\dashboardAdmin.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('dashboardAdmin', [], true)
+ 5 APPPATH\Controllers\Admin_DashboardController.php(15): view('dashboardAdmin', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_DashboardController->adminDashboard()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_DashboardController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 14:19:28 --> ArgumentCountError: Too few arguments to function App\Controllers\Admin_CRUD_controller::deleteUser(), 0 passed in C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php on line 933 and exactly 1 expected
+[Method: GET, Route: delete]
+in APPPATH\Controllers\Admin_CRUD_controller.php on line 31.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->deleteUser()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 14:22:38 --> ErrorException: Undefined array key "UserID"
+[Method: GET, Route: Dashboard_admin]
+in APPPATH\Views\dashboardAdmin.php on line 182.
+ 1 APPPATH\Views\dashboardAdmin.php(182): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "UserID"', 'C:\\xampp\\htdocs\\GestionDeExamens\\app\\Views\\dashboardAdmin.php', 182)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\GestionDeExamens\\app\\Views\\dashboardAdmin.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('dashboardAdmin', [], true)
+ 5 APPPATH\Controllers\Admin_DashboardController.php(15): view('dashboardAdmin', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_DashboardController->adminDashboard()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_DashboardController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 14:24:38 --> ErrorException: Attempt to read property "UserID" on array
+[Method: GET, Route: Dashboard_admin]
+in APPPATH\Views\dashboardAdmin.php on line 182.
+ 1 APPPATH\Views\dashboardAdmin.php(182): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "UserID" on array', 'C:\\xampp\\htdocs\\GestionDeExamens\\app\\Views\\dashboardAdmin.php', 182)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\GestionDeExamens\\app\\Views\\dashboardAdmin.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('dashboardAdmin', [], true)
+ 5 APPPATH\Controllers\Admin_DashboardController.php(15): view('dashboardAdmin', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_DashboardController->adminDashboard()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_DashboardController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 14:25:15 --> ErrorException: Undefined array key "UserID"
+[Method: GET, Route: Dashboard_admin]
+in APPPATH\Views\dashboardAdmin.php on line 182.
+ 1 APPPATH\Views\dashboardAdmin.php(182): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "UserID"', 'C:\\xampp\\htdocs\\GestionDeExamens\\app\\Views\\dashboardAdmin.php', 182)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\GestionDeExamens\\app\\Views\\dashboardAdmin.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('dashboardAdmin', [], true)
+ 5 APPPATH\Controllers\Admin_DashboardController.php(15): view('dashboardAdmin', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_DashboardController->adminDashboard()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_DashboardController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 14:27:29 --> ErrorException: Undefined array key "UserID"
+[Method: GET, Route: Dashboard_admin]
+in APPPATH\Views\dashboardAdmin.php on line 182.
+ 1 APPPATH\Views\dashboardAdmin.php(182): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "UserID"', 'C:\\xampp\\htdocs\\GestionDeExamens\\app\\Views\\dashboardAdmin.php', 182)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\GestionDeExamens\\app\\Views\\dashboardAdmin.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('dashboardAdmin', [], true)
+ 5 APPPATH\Controllers\Admin_DashboardController.php(15): view('dashboardAdmin', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_DashboardController->adminDashboard()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_DashboardController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 14:32:58 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Connection::get_where()
+[Method: GET, Route: delete/12]
+in APPPATH\Models\AdminCRUDModel.php on line 40.
+ 1 APPPATH\Controllers\Admin_CRUD_controller.php(35): App\Models\AdminCRUDModel->getById('12')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->deleteUser('12')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 14:34:55 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: delete/12]
+in SYSTEMPATH\Database\BaseConnection.php on line 927.
+ 1 APPPATH\Models\AdminCRUDModel.php(40): CodeIgniter\Database\BaseConnection->table(null)
+ 2 APPPATH\Controllers\Admin_CRUD_controller.php(35): App\Models\AdminCRUDModel->getById('12')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->deleteUser('12')
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 14:35:51 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Connection::delete()
+[Method: GET, Route: delete/12]
+in APPPATH\Models\AdminCRUDModel.php on line 58.
+ 1 APPPATH\Controllers\Admin_CRUD_controller.php(37): App\Models\AdminCRUDModel->delete_user('12')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->deleteUser('12')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-01-24 14:37:23 --> mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`gestionexams`.`accounts`, CONSTRAINT `accounts_ibfk_1` FOREIGN KEY (`UserID`) REFERENCES `users` (`UserID`)) in C:\xampp\htdocs\GestionDeExamens\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\GestionDeExamens\system\Database\MySQLi\Connection.php(312): mysqli->query('DELETE FROM `us...', 0)
+#1 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `us...')
+#2 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `us...')
+#3 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseBuilder.php(2843): CodeIgniter\Database\BaseConnection->query('DELETE FROM `us...', Array, false)
+#4 C:\xampp\htdocs\GestionDeExamens\app\Models\AdminCRUDModel.php(58): CodeIgniter\Database\BaseBuilder->delete(Array)
+#5 C:\xampp\htdocs\GestionDeExamens\app\Controllers\Admin_CRUD_controller.php(37): App\Models\AdminCRUDModel->delete_user('11')
+#6 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->deleteUser('11')
+#7 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+#8 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\GestionDeExamens\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\GestionDeExamens\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\GestionDeExamens\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-01-24 14:37:23 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot delete or update a parent row: a foreign key constraint fails (`gestionexams`.`accounts`, CONSTRAINT `accounts_ibfk_1` FOREIGN KEY (`UserID`) REFERENCES `users` (`UserID`))
+[Method: GET, Route: delete/11]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2843): CodeIgniter\Database\BaseConnection->query('DELETE FROM `users`
+WHERE `UserID` = :UserID:', [...], false)
+ 2 APPPATH\Models\AdminCRUDModel.php(58): CodeIgniter\Database\BaseBuilder->delete([...])
+ 3 APPPATH\Controllers\Admin_CRUD_controller.php(37): App\Models\AdminCRUDModel->delete_user('11')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->deleteUser('11')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 14:37:23 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot delete or update a parent row: a foreign key constraint fails (`gestionexams`.`accounts`, CONSTRAINT `accounts_ibfk_1` FOREIGN KEY (`UserID`) REFERENCES `users` (`UserID`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `users`
+WHERE `UserID` = \'11\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `users`
+WHERE `UserID` = \'11\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2843): CodeIgniter\Database\BaseConnection->query('DELETE FROM `users`
+WHERE `UserID` = :UserID:', [...], false)
+ 4 APPPATH\Models\AdminCRUDModel.php(58): CodeIgniter\Database\BaseBuilder->delete([...])
+ 5 APPPATH\Controllers\Admin_CRUD_controller.php(37): App\Models\AdminCRUDModel->delete_user('11')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->deleteUser('11')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 14:37:23 --> [Caused by] mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`gestionexams`.`accounts`, CONSTRAINT `accounts_ibfk_1` FOREIGN KEY (`UserID`) REFERENCES `users` (`UserID`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('DELETE FROM `users`
+WHERE `UserID` = \'11\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `users`
+WHERE `UserID` = \'11\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `users`
+WHERE `UserID` = \'11\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2843): CodeIgniter\Database\BaseConnection->query('DELETE FROM `users`
+WHERE `UserID` = :UserID:', [...], false)
+ 5 APPPATH\Models\AdminCRUDModel.php(58): CodeIgniter\Database\BaseBuilder->delete([...])
+ 6 APPPATH\Controllers\Admin_CRUD_controller.php(37): App\Models\AdminCRUDModel->delete_user('11')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->deleteUser('11')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-01-24 14:37:45 --> mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`gestionexams`.`accounts`, CONSTRAINT `accounts_ibfk_1` FOREIGN KEY (`UserID`) REFERENCES `users` (`UserID`)) in C:\xampp\htdocs\GestionDeExamens\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\GestionDeExamens\system\Database\MySQLi\Connection.php(312): mysqli->query('DELETE FROM `us...', 0)
+#1 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `us...')
+#2 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `us...')
+#3 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseBuilder.php(2843): CodeIgniter\Database\BaseConnection->query('DELETE FROM `us...', Array, false)
+#4 C:\xampp\htdocs\GestionDeExamens\app\Models\AdminCRUDModel.php(58): CodeIgniter\Database\BaseBuilder->delete(Array)
+#5 C:\xampp\htdocs\GestionDeExamens\app\Controllers\Admin_CRUD_controller.php(37): App\Models\AdminCRUDModel->delete_user('11')
+#6 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->deleteUser('11')
+#7 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+#8 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\GestionDeExamens\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\GestionDeExamens\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\GestionDeExamens\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-01-24 14:37:45 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot delete or update a parent row: a foreign key constraint fails (`gestionexams`.`accounts`, CONSTRAINT `accounts_ibfk_1` FOREIGN KEY (`UserID`) REFERENCES `users` (`UserID`))
+[Method: GET, Route: delete/11]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2843): CodeIgniter\Database\BaseConnection->query('DELETE FROM `users`
+WHERE `UserID` = :UserID:', [...], false)
+ 2 APPPATH\Models\AdminCRUDModel.php(58): CodeIgniter\Database\BaseBuilder->delete([...])
+ 3 APPPATH\Controllers\Admin_CRUD_controller.php(37): App\Models\AdminCRUDModel->delete_user('11')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->deleteUser('11')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 14:37:45 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot delete or update a parent row: a foreign key constraint fails (`gestionexams`.`accounts`, CONSTRAINT `accounts_ibfk_1` FOREIGN KEY (`UserID`) REFERENCES `users` (`UserID`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `users`
+WHERE `UserID` = \'11\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `users`
+WHERE `UserID` = \'11\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2843): CodeIgniter\Database\BaseConnection->query('DELETE FROM `users`
+WHERE `UserID` = :UserID:', [...], false)
+ 4 APPPATH\Models\AdminCRUDModel.php(58): CodeIgniter\Database\BaseBuilder->delete([...])
+ 5 APPPATH\Controllers\Admin_CRUD_controller.php(37): App\Models\AdminCRUDModel->delete_user('11')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->deleteUser('11')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 14:37:45 --> [Caused by] mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`gestionexams`.`accounts`, CONSTRAINT `accounts_ibfk_1` FOREIGN KEY (`UserID`) REFERENCES `users` (`UserID`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('DELETE FROM `users`
+WHERE `UserID` = \'11\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `users`
+WHERE `UserID` = \'11\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `users`
+WHERE `UserID` = \'11\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2843): CodeIgniter\Database\BaseConnection->query('DELETE FROM `users`
+WHERE `UserID` = :UserID:', [...], false)
+ 5 APPPATH\Models\AdminCRUDModel.php(58): CodeIgniter\Database\BaseBuilder->delete([...])
+ 6 APPPATH\Controllers\Admin_CRUD_controller.php(37): App\Models\AdminCRUDModel->delete_user('11')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->deleteUser('11')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 15:06:18 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Connection::select()
+[Method: POST, Route: add_User]
+in APPPATH\Models\AdminCRUDModel.php on line 10.
+ 1 APPPATH\Controllers\Admin_CRUD_controller.php(19): App\Models\AdminCRUDModel->add_user('salam', 'salaam', 'salam@exemple.com', 'etudiant')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->addUser()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 15:09:03 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Connection::get()
+[Method: POST, Route: add_User]
+in APPPATH\Models\AdminCRUDModel.php on line 11.
+ 1 APPPATH\Controllers\Admin_CRUD_controller.php(19): App\Models\AdminCRUDModel->add_user('salam', 'salaam', 'salam@exemple.com', 'etudiant')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->addUser()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 15:09:43 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Connection::get()
+[Method: POST, Route: add_User]
+in APPPATH\Models\AdminCRUDModel.php on line 13.
+ 1 APPPATH\Controllers\Admin_CRUD_controller.php(19): App\Models\AdminCRUDModel->add_user('salam', 'salaam', 'salam@exemple.com', 'etudiant')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->addUser()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 15:10:54 --> ParseError: syntax error, unexpected token "public"
+[Method: GET, Route: Dashboard_admin]
+in APPPATH\Models\AdminCRUDModel.php on line 11.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\GestionDeExamens\\app\\Models\\AdminCRUDModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\AdminCRUDModel')
+ 3 APPPATH\Controllers\Admin_DashboardController.php(9): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\AdminCRUDModel')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_DashboardController->adminDashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_DashboardController))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-01-24 15:11:14 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`gestionexams`.`users`, CONSTRAINT `users_ibfk_1` FOREIGN KEY (`RoleID`) REFERENCES `roles` (`RoleID`)) in C:\xampp\htdocs\GestionDeExamens\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\GestionDeExamens\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `us...', 0)
+#1 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `us...')
+#2 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `us...')
+#3 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `us...', Array, false)
+#4 C:\xampp\htdocs\GestionDeExamens\app\Models\AdminCRUDModel.php(27): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\GestionDeExamens\app\Controllers\Admin_CRUD_controller.php(19): App\Models\AdminCRUDModel->add_user('salam', 'salaam', 'salam@exemple.c...', 'etudiant')
+#6 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->addUser()
+#7 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+#8 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\GestionDeExamens\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\GestionDeExamens\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\GestionDeExamens\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-01-24 15:11:14 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`gestionexams`.`users`, CONSTRAINT `users_ibfk_1` FOREIGN KEY (`RoleID`) REFERENCES `roles` (`RoleID`))
+[Method: POST, Route: add_User]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`FirstName`, `LastName`, `AcademicEmail`, `RoleID`) VALUES (:FirstName:, :LastName:, :AcademicEmail:, :RoleID:)', [...], false)
+ 2 APPPATH\Models\AdminCRUDModel.php(27): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Admin_CRUD_controller.php(19): App\Models\AdminCRUDModel->add_user('salam', 'salaam', 'salam@exemple.com', 'etudiant')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->addUser()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 15:11:14 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`gestionexams`.`users`, CONSTRAINT `users_ibfk_1` FOREIGN KEY (`RoleID`) REFERENCES `roles` (`RoleID`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `users` (`FirstName`, `LastName`, `AcademicEmail`, `RoleID`) VALUES (\'salam\', \'salaam\', \'salam@exemple.com\', \'etudiant\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `users` (`FirstName`, `LastName`, `AcademicEmail`, `RoleID`) VALUES (\'salam\', \'salaam\', \'salam@exemple.com\', \'etudiant\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`FirstName`, `LastName`, `AcademicEmail`, `RoleID`) VALUES (:FirstName:, :LastName:, :AcademicEmail:, :RoleID:)', [...], false)
+ 4 APPPATH\Models\AdminCRUDModel.php(27): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Admin_CRUD_controller.php(19): App\Models\AdminCRUDModel->add_user('salam', 'salaam', 'salam@exemple.com', 'etudiant')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->addUser()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 15:11:14 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`gestionexams`.`users`, CONSTRAINT `users_ibfk_1` FOREIGN KEY (`RoleID`) REFERENCES `roles` (`RoleID`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `users` (`FirstName`, `LastName`, `AcademicEmail`, `RoleID`) VALUES (\'salam\', \'salaam\', \'salam@exemple.com\', \'etudiant\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `users` (`FirstName`, `LastName`, `AcademicEmail`, `RoleID`) VALUES (\'salam\', \'salaam\', \'salam@exemple.com\', \'etudiant\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `users` (`FirstName`, `LastName`, `AcademicEmail`, `RoleID`) VALUES (\'salam\', \'salaam\', \'salam@exemple.com\', \'etudiant\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`FirstName`, `LastName`, `AcademicEmail`, `RoleID`) VALUES (:FirstName:, :LastName:, :AcademicEmail:, :RoleID:)', [...], false)
+ 5 APPPATH\Models\AdminCRUDModel.php(27): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Admin_CRUD_controller.php(19): App\Models\AdminCRUDModel->add_user('salam', 'salaam', 'salam@exemple.com', 'etudiant')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->addUser()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 15:19:15 --> ParseError: syntax error, unexpected token "}", expecting ";"
+[Method: GET, Route: Dashboard_admin]
+in APPPATH\Models\AdminCRUDModel.php on line 24.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\GestionDeExamens\\app\\Models\\AdminCRUDModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\AdminCRUDModel')
+ 3 APPPATH\Controllers\Admin_DashboardController.php(9): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\AdminCRUDModel')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_DashboardController->adminDashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_DashboardController))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 15:19:16 --> ParseError: syntax error, unexpected token "}", expecting ";"
+[Method: GET, Route: Dashboard_admin]
+in APPPATH\Models\AdminCRUDModel.php on line 24.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\GestionDeExamens\\app\\Models\\AdminCRUDModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\AdminCRUDModel')
+ 3 APPPATH\Controllers\Admin_DashboardController.php(9): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\AdminCRUDModel')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_DashboardController->adminDashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_DashboardController))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-01-24 15:36:44 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`gestionexams`.`users`, CONSTRAINT `users_ibfk_1` FOREIGN KEY (`RoleID`) REFERENCES `roles` (`RoleID`)) in C:\xampp\htdocs\GestionDeExamens\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\GestionDeExamens\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `us...', 0)
+#1 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `us...')
+#2 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `us...')
+#3 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `us...', Array, false)
+#4 C:\xampp\htdocs\GestionDeExamens\app\Models\AdminCRUDModel.php(30): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\GestionDeExamens\app\Controllers\Admin_CRUD_controller.php(19): App\Models\AdminCRUDModel->add_user('salam', 'salaamm', 'salam@exemple.c...', 'etudiant')
+#6 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->addUser()
+#7 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+#8 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\GestionDeExamens\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\GestionDeExamens\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\GestionDeExamens\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-01-24 15:36:44 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`gestionexams`.`users`, CONSTRAINT `users_ibfk_1` FOREIGN KEY (`RoleID`) REFERENCES `roles` (`RoleID`))
+[Method: POST, Route: add_User]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`FirstName`, `LastName`, `AcademicEmail`, `RoleID`) VALUES (:FirstName:, :LastName:, :AcademicEmail:, :RoleID:)', [...], false)
+ 2 APPPATH\Models\AdminCRUDModel.php(30): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Admin_CRUD_controller.php(19): App\Models\AdminCRUDModel->add_user('salam', 'salaamm', 'salam@exemple.com', 'etudiant')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->addUser()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 15:36:44 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`gestionexams`.`users`, CONSTRAINT `users_ibfk_1` FOREIGN KEY (`RoleID`) REFERENCES `roles` (`RoleID`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `users` (`FirstName`, `LastName`, `AcademicEmail`, `RoleID`) VALUES (\'salam\', \'salaamm\', \'salam@exemple.com\', \'etudiant\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `users` (`FirstName`, `LastName`, `AcademicEmail`, `RoleID`) VALUES (\'salam\', \'salaamm\', \'salam@exemple.com\', \'etudiant\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`FirstName`, `LastName`, `AcademicEmail`, `RoleID`) VALUES (:FirstName:, :LastName:, :AcademicEmail:, :RoleID:)', [...], false)
+ 4 APPPATH\Models\AdminCRUDModel.php(30): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Admin_CRUD_controller.php(19): App\Models\AdminCRUDModel->add_user('salam', 'salaamm', 'salam@exemple.com', 'etudiant')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->addUser()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 15:36:44 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`gestionexams`.`users`, CONSTRAINT `users_ibfk_1` FOREIGN KEY (`RoleID`) REFERENCES `roles` (`RoleID`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `users` (`FirstName`, `LastName`, `AcademicEmail`, `RoleID`) VALUES (\'salam\', \'salaamm\', \'salam@exemple.com\', \'etudiant\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `users` (`FirstName`, `LastName`, `AcademicEmail`, `RoleID`) VALUES (\'salam\', \'salaamm\', \'salam@exemple.com\', \'etudiant\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `users` (`FirstName`, `LastName`, `AcademicEmail`, `RoleID`) VALUES (\'salam\', \'salaamm\', \'salam@exemple.com\', \'etudiant\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`FirstName`, `LastName`, `AcademicEmail`, `RoleID`) VALUES (:FirstName:, :LastName:, :AcademicEmail:, :RoleID:)', [...], false)
+ 5 APPPATH\Models\AdminCRUDModel.php(30): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Admin_CRUD_controller.php(19): App\Models\AdminCRUDModel->add_user('salam', 'salaamm', 'salam@exemple.com', 'etudiant')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->addUser()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 18:25:24 --> ErrorException: Undefined variable $UserID
+[Method: GET, Route: update/6]
+in APPPATH\Controllers\Admin_CRUD_controller.php on line 36.
+ 1 APPPATH\Controllers\Admin_CRUD_controller.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $UserID', 'C:\\xampp\\htdocs\\GestionDeExamens\\app\\Controllers\\Admin_CRUD_controller.php', 36)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->updateUser('6')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 18:25:29 --> ErrorException: Undefined variable $UserID
+[Method: GET, Route: update/7]
+in APPPATH\Controllers\Admin_CRUD_controller.php on line 36.
+ 1 APPPATH\Controllers\Admin_CRUD_controller.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $UserID', 'C:\\xampp\\htdocs\\GestionDeExamens\\app\\Controllers\\Admin_CRUD_controller.php', 36)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->updateUser('7')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 18:26:40 --> ArgumentCountError: Too few arguments to function App\Models\AdminCRUDModel::update_user(), 4 passed in C:\xampp\htdocs\GestionDeExamens\app\Controllers\Admin_CRUD_controller.php on line 38 and exactly 5 expected
+[Method: GET, Route: update/16]
+in APPPATH\Models\AdminCRUDModel.php on line 49.
+ 1 APPPATH\Controllers\Admin_CRUD_controller.php(38): App\Models\AdminCRUDModel->update_user(null, null, null, null)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->updateUser('16')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 18:27:26 --> TypeError: CodeIgniter\Database\BaseBuilder::update(): Argument #3 ($limit) must be of type ?int, array given, called in C:\xampp\htdocs\GestionDeExamens\app\Models\AdminCRUDModel.php on line 50
+[Method: GET, Route: update/7]
+in SYSTEMPATH\Database\BaseBuilder.php on line 2484.
+ 1 APPPATH\Models\AdminCRUDModel.php(50): CodeIgniter\Database\BaseBuilder->update('users', [...], [...])
+ 2 APPPATH\Controllers\Admin_CRUD_controller.php(38): App\Models\AdminCRUDModel->update_user('7', null, null, null, null)
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->updateUser('7')
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 18:28:19 --> ParseError: Unclosed '(' on line 50 does not match '}'
+[Method: GET, Route: Dashboard_admin]
+in APPPATH\Models\AdminCRUDModel.php on line 55.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\GestionDeExamens\\app\\Models\\AdminCRUDModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\AdminCRUDModel')
+ 3 APPPATH\Controllers\Admin_DashboardController.php(9): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\AdminCRUDModel')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_DashboardController->adminDashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_DashboardController))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-01-24 18:28:51 --> mysqli_sql_exception: Unknown column 'users' in 'field list' in C:\xampp\htdocs\GestionDeExamens\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\GestionDeExamens\system\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `users` ...', 0)
+#1 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `users` ...')
+#2 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `users` ...')
+#3 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `users` ...', Array, false)
+#4 C:\xampp\htdocs\GestionDeExamens\app\Models\AdminCRUDModel.php(50): CodeIgniter\Database\BaseBuilder->update('users', Array)
+#5 C:\xampp\htdocs\GestionDeExamens\app\Controllers\Admin_CRUD_controller.php(38): App\Models\AdminCRUDModel->update_user(NULL, NULL, NULL, NULL)
+#6 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->updateUser('16')
+#7 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+#8 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\GestionDeExamens\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\GestionDeExamens\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\GestionDeExamens\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-01-24 18:28:51 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'users' in 'field list'
+[Method: GET, Route: update/16]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `users` SET `users` = :users:
+WHERE `FirstName` IS NULL
+AND `LastName` IS NULL
+AND `AcademicEmail` IS NULL
+AND `RoleID` IS NULL', [...], false)
+ 2 APPPATH\Models\AdminCRUDModel.php(50): CodeIgniter\Database\BaseBuilder->update('users', [...])
+ 3 APPPATH\Controllers\Admin_CRUD_controller.php(38): App\Models\AdminCRUDModel->update_user(null, null, null, null)
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->updateUser('16')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 18:28:51 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'users' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `users` SET `users` = \'\'
+WHERE `FirstName` IS NULL
+AND `LastName` IS NULL
+AND `AcademicEmail` IS NULL
+AND `RoleID` IS NULL')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `users` SET `users` = \'\'
+WHERE `FirstName` IS NULL
+AND `LastName` IS NULL
+AND `AcademicEmail` IS NULL
+AND `RoleID` IS NULL')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `users` SET `users` = :users:
+WHERE `FirstName` IS NULL
+AND `LastName` IS NULL
+AND `AcademicEmail` IS NULL
+AND `RoleID` IS NULL', [...], false)
+ 4 APPPATH\Models\AdminCRUDModel.php(50): CodeIgniter\Database\BaseBuilder->update('users', [...])
+ 5 APPPATH\Controllers\Admin_CRUD_controller.php(38): App\Models\AdminCRUDModel->update_user(null, null, null, null)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->updateUser('16')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 18:28:51 --> [Caused by] mysqli_sql_exception: Unknown column 'users' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `users` SET `users` = \'\'
+WHERE `FirstName` IS NULL
+AND `LastName` IS NULL
+AND `AcademicEmail` IS NULL
+AND `RoleID` IS NULL', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `users` SET `users` = \'\'
+WHERE `FirstName` IS NULL
+AND `LastName` IS NULL
+AND `AcademicEmail` IS NULL
+AND `RoleID` IS NULL')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `users` SET `users` = \'\'
+WHERE `FirstName` IS NULL
+AND `LastName` IS NULL
+AND `AcademicEmail` IS NULL
+AND `RoleID` IS NULL')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `users` SET `users` = :users:
+WHERE `FirstName` IS NULL
+AND `LastName` IS NULL
+AND `AcademicEmail` IS NULL
+AND `RoleID` IS NULL', [...], false)
+ 5 APPPATH\Models\AdminCRUDModel.php(50): CodeIgniter\Database\BaseBuilder->update('users', [...])
+ 6 APPPATH\Controllers\Admin_CRUD_controller.php(38): App\Models\AdminCRUDModel->update_user(null, null, null, null)
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->updateUser('16')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-01-24 18:31:05 --> mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`gestionexams`.`notes`, CONSTRAINT `notes_ibfk_1` FOREIGN KEY (`StudentID`) REFERENCES `users` (`UserID`)) in C:\xampp\htdocs\GestionDeExamens\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\GestionDeExamens\system\Database\MySQLi\Connection.php(312): mysqli->query('DELETE FROM `us...', 0)
+#1 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `us...')
+#2 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `us...')
+#3 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseBuilder.php(2843): CodeIgniter\Database\BaseConnection->query('DELETE FROM `us...', Array, false)
+#4 C:\xampp\htdocs\GestionDeExamens\app\Models\AdminCRUDModel.php(60): CodeIgniter\Database\BaseBuilder->delete(Array)
+#5 C:\xampp\htdocs\GestionDeExamens\app\Controllers\Admin_CRUD_controller.php(50): App\Models\AdminCRUDModel->delete_user('7')
+#6 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->deleteUser('7')
+#7 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+#8 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\GestionDeExamens\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\GestionDeExamens\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\GestionDeExamens\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-01-24 18:31:05 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot delete or update a parent row: a foreign key constraint fails (`gestionexams`.`notes`, CONSTRAINT `notes_ibfk_1` FOREIGN KEY (`StudentID`) REFERENCES `users` (`UserID`))
+[Method: GET, Route: delete/7]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2843): CodeIgniter\Database\BaseConnection->query('DELETE FROM `users`
+WHERE `UserID` = :UserID:', [...], false)
+ 2 APPPATH\Models\AdminCRUDModel.php(60): CodeIgniter\Database\BaseBuilder->delete([...])
+ 3 APPPATH\Controllers\Admin_CRUD_controller.php(50): App\Models\AdminCRUDModel->delete_user('7')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->deleteUser('7')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 18:31:05 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot delete or update a parent row: a foreign key constraint fails (`gestionexams`.`notes`, CONSTRAINT `notes_ibfk_1` FOREIGN KEY (`StudentID`) REFERENCES `users` (`UserID`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `users`
+WHERE `UserID` = \'7\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `users`
+WHERE `UserID` = \'7\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2843): CodeIgniter\Database\BaseConnection->query('DELETE FROM `users`
+WHERE `UserID` = :UserID:', [...], false)
+ 4 APPPATH\Models\AdminCRUDModel.php(60): CodeIgniter\Database\BaseBuilder->delete([...])
+ 5 APPPATH\Controllers\Admin_CRUD_controller.php(50): App\Models\AdminCRUDModel->delete_user('7')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->deleteUser('7')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 18:31:05 --> [Caused by] mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`gestionexams`.`notes`, CONSTRAINT `notes_ibfk_1` FOREIGN KEY (`StudentID`) REFERENCES `users` (`UserID`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('DELETE FROM `users`
+WHERE `UserID` = \'7\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `users`
+WHERE `UserID` = \'7\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `users`
+WHERE `UserID` = \'7\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2843): CodeIgniter\Database\BaseConnection->query('DELETE FROM `users`
+WHERE `UserID` = :UserID:', [...], false)
+ 5 APPPATH\Models\AdminCRUDModel.php(60): CodeIgniter\Database\BaseBuilder->delete([...])
+ 6 APPPATH\Controllers\Admin_CRUD_controller.php(50): App\Models\AdminCRUDModel->delete_user('7')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->deleteUser('7')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-01-24 18:34:24 --> mysqli_sql_exception: Unknown column 'users' in 'field list' in C:\xampp\htdocs\GestionDeExamens\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\GestionDeExamens\system\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `users` ...', 0)
+#1 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `users` ...')
+#2 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `users` ...')
+#3 C:\xampp\htdocs\GestionDeExamens\system\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `users` ...', Array, false)
+#4 C:\xampp\htdocs\GestionDeExamens\app\Models\AdminCRUDModel.php(50): CodeIgniter\Database\BaseBuilder->update('users', Array)
+#5 C:\xampp\htdocs\GestionDeExamens\app\Controllers\Admin_CRUD_controller.php(38): App\Models\AdminCRUDModel->update_user(NULL, NULL, NULL, NULL, '7')
+#6 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->updateUser('7')
+#7 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+#8 C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\GestionDeExamens\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\GestionDeExamens\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\GestionDeExamens\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-01-24 18:34:24 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'users' in 'field list'
+[Method: GET, Route: update/7]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `users` SET `users` = :users:
+WHERE `FirstName` IS NULL
+AND `LastName` IS NULL
+AND `AcademicEmail` IS NULL
+AND `RoleID` IS NULL', [...], false)
+ 2 APPPATH\Models\AdminCRUDModel.php(50): CodeIgniter\Database\BaseBuilder->update('users', [...])
+ 3 APPPATH\Controllers\Admin_CRUD_controller.php(38): App\Models\AdminCRUDModel->update_user(null, null, null, null, '7')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->updateUser('7')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 18:34:24 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'users' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `users` SET `users` = \'\'
+WHERE `FirstName` IS NULL
+AND `LastName` IS NULL
+AND `AcademicEmail` IS NULL
+AND `RoleID` IS NULL')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `users` SET `users` = \'\'
+WHERE `FirstName` IS NULL
+AND `LastName` IS NULL
+AND `AcademicEmail` IS NULL
+AND `RoleID` IS NULL')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `users` SET `users` = :users:
+WHERE `FirstName` IS NULL
+AND `LastName` IS NULL
+AND `AcademicEmail` IS NULL
+AND `RoleID` IS NULL', [...], false)
+ 4 APPPATH\Models\AdminCRUDModel.php(50): CodeIgniter\Database\BaseBuilder->update('users', [...])
+ 5 APPPATH\Controllers\Admin_CRUD_controller.php(38): App\Models\AdminCRUDModel->update_user(null, null, null, null, '7')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->updateUser('7')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 18:34:24 --> [Caused by] mysqli_sql_exception: Unknown column 'users' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `users` SET `users` = \'\'
+WHERE `FirstName` IS NULL
+AND `LastName` IS NULL
+AND `AcademicEmail` IS NULL
+AND `RoleID` IS NULL', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `users` SET `users` = \'\'
+WHERE `FirstName` IS NULL
+AND `LastName` IS NULL
+AND `AcademicEmail` IS NULL
+AND `RoleID` IS NULL')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `users` SET `users` = \'\'
+WHERE `FirstName` IS NULL
+AND `LastName` IS NULL
+AND `AcademicEmail` IS NULL
+AND `RoleID` IS NULL')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `users` SET `users` = :users:
+WHERE `FirstName` IS NULL
+AND `LastName` IS NULL
+AND `AcademicEmail` IS NULL
+AND `RoleID` IS NULL', [...], false)
+ 5 APPPATH\Models\AdminCRUDModel.php(50): CodeIgniter\Database\BaseBuilder->update('users', [...])
+ 6 APPPATH\Controllers\Admin_CRUD_controller.php(38): App\Models\AdminCRUDModel->update_user(null, null, null, null, '7')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->updateUser('7')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 18:51:09 --> ArgumentCountError: Too few arguments to function App\Controllers\Admin_CRUD_controller::updateUser(), 0 passed in C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php on line 933 and exactly 1 expected
+[Method: POST, Route: updateUser]
+in APPPATH\Controllers\Admin_CRUD_controller.php on line 26.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->updateUser()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 19:01:05 --> ArgumentCountError: Too few arguments to function App\Controllers\Admin_CRUD_controller::updateUser(), 0 passed in C:\xampp\htdocs\GestionDeExamens\system\CodeIgniter.php on line 933 and exactly 1 expected
+[Method: POST, Route: updateUser]
+in APPPATH\Controllers\Admin_CRUD_controller.php on line 26.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->updateUser()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 19:05:27 --> ErrorException: Undefined variable $userID
+[Method: GET, Route: Dashboard_admin]
+in APPPATH\Views\dashboardAdmin.php on line 306.
+ 1 APPPATH\Views\dashboardAdmin.php(306): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $userID', 'C:\\xampp\\htdocs\\GestionDeExamens\\app\\Views\\dashboardAdmin.php', 306)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\GestionDeExamens\\app\\Views\\dashboardAdmin.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('dashboardAdmin', [], true)
+ 5 APPPATH\Controllers\Admin_DashboardController.php(15): view('dashboardAdmin', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_DashboardController->adminDashboard()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_DashboardController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 19:09:09 --> ErrorException: Undefined variable $UserID
+[Method: POST, Route: updateUser]
+in APPPATH\Controllers\Admin_CRUD_controller.php on line 37.
+ 1 APPPATH\Controllers\Admin_CRUD_controller.php(37): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $UserID', 'C:\\xampp\\htdocs\\GestionDeExamens\\app\\Controllers\\Admin_CRUD_controller.php', 37)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->updateUser()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-01-24 19:10:36 --> ErrorException: Undefined variable $UserID
+[Method: POST, Route: updateUser]
+in APPPATH\Controllers\Admin_CRUD_controller.php on line 37.
+ 1 APPPATH\Controllers\Admin_CRUD_controller.php(37): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $UserID', 'C:\\xampp\\htdocs\\GestionDeExamens\\app\\Controllers\\Admin_CRUD_controller.php', 37)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin_CRUD_controller->updateUser()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_CRUD_controller))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
